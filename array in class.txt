@@ -1,0 +1,32 @@
+import java.util.Arrays;
+public class Main{
+    public static void main(String[]args){
+        int[]numbers={5,2,8,3,6};
+        Arrays.sort(numbers);
+        int[]num2={8,5,6};
+        int[]num7={8,5,6};
+        int[]number={1,5,9,8,0};
+        int index=Arrays.binarySearch(number,8);
+         int[]arr=new int[6];
+         Arrays.fill(arr,9);
+        int[]original={5,9,3,6,1};
+        int[]copied=Arrays.copyOf(original,3);
+    String[]names={"gokul","bala","sekar"};
+     int[][]numbers1={{9,3,0},{8,6,1},{2,7,4}};
+     int[][]numbers1Copy=Arrays.copyOf(numbers1,numbers1.length);
+
+
+
+
+System.out.println("Sorted Array:"+Arrays.toString(numbers));
+System.out.println(Arrays.equals(num2,num7));
+System.out.println("index of 8 is"+ index);
+System.out.println("Filled Array:"+Arrays.toString(arr));
+System.out.println("copied Array:"+Arrays.toString(copied));
+System.out.println("Array as String:"+Arrays.toString(names));
+System.out.println(" All the array are equal to each other?");
+System.out.println(Arrays.deepEquals(numbers1,numbers1Copy));
+System.out.println(Arrays.deepToString(numbers1Copy));
+
+    }
+}
